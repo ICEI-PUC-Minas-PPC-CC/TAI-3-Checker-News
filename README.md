@@ -1,33 +1,37 @@
 # Checker News
 
-**Trabalho Acadêmico Integrado III** · Ciência da Computação · PUC Minas, Poços de Caldas · 2026/2
+Trabalho Acadêmico Integrado III · Ciência da Computação · PUC Minas, Poços de Caldas · 2026/2
 
-O Checker News reúne matérias relacionadas a um assunto para que o leitor compare datas, fontes e contexto antes de compartilhar. O aplicativo não determina a veracidade de uma afirmação pela quantidade de resultados.
+O Checker News ajuda quem recebeu uma notícia pelo celular a conferir de onde ela veio. A pessoa pesquisa o assunto, compara a data e o veículo de cada matéria e abre o texto original. Quando várias publicações repetem a mesma notícia, o aplicativo mostra quantas fontes diferentes apareceram.
 
-## Guia de leitura
+## Entregas
 
-| Etapa | Documentação |
+| Etapa | Documentos |
 |---|---|
-| 1 · Problema e proposta | [Documento de Contexto](Documento%20de%20Contexto.md) · [Especificação do Projeto](Especificação%20do%20Projeto.md) |
-| 2 · Custos e receita | [Plano de Negócios](Plano%20de%20Negócios.md) |
-| 3 · Produto | [Projeto de Interface](Projeto%20de%20Interface.md) · [Arquitetura do Sistema](Arquitetura%20do%20Sistema.md) · [Template, contribuições e Kanban](Template.md) |
-| 3 · Estratégia | [Balanced Scorecard](Etapa_3/planilhas/Balanced_Scorecard_Checker_News.xlsx) · [SWOT](Etapa_3/docs/Analise_SWOT_Checker_News.md) · [Fluxo de Caixa](Etapa_3/planilhas/Fluxo_de_Caixa_Checker_News.xlsx) · [Comparação mensal](Planejamento.md) |
-
-[Kanban do projeto](https://github.com/orgs/ICEI-PUC-Minas-PPC-CC/projects/271) · [Contribuições individuais](Template.md)
+| 1 · Contexto e requisitos | [Documento de Contexto](Documento%20de%20Contexto.md) com Lean Canvas, missão, visão e valores · [Especificação do Projeto](Especificação%20do%20Projeto.md) |
+| 2 · Modelo de negócio | [Plano de Negócios](Plano%20de%20Negócios.md) · [Cenários Lean e ideal](Planejamento.md) |
+| 3 · Aplicativo | [Projeto de Interface](Projeto%20de%20Interface.md) · [Template](Template.md) · [Arquitetura do Sistema](Arquitetura%20do%20Sistema.md) · [Testes](Etapa_3/docs/Auditoria_Documentacao.md) |
+| 3 · Planejamento | [Balanced Scorecard](Etapa_3/planilhas/Balanced_Scorecard_Checker_News.xlsx) · [SWOT](Etapa_3/docs/Analise_SWOT_Checker_News.md) · [Fluxo de caixa Lean](Etapa_3/planilhas/Fluxo_de_Caixa_Checker_News.xlsx) · [Viabilidade](Etapa_3/docs/Viabilidade_Economica_Checker_News.md) |
 
 ## Equipe
 
 Angelo Henrique Assalim, Davi Teixeira Neofiti, Rafael Medeiros Ferreira, Vinícius Augusto, Otávio Bruno Barbosa de Oliveira e João Pedro Mariano.
 
-## Implementação e testes
+[Kanban no GitHub](https://github.com/orgs/ICEI-PUC-Minas-PPC-CC/projects/271) · [Contribuições e tarefas](Etapa_3/docs/Kanban_Etapa_3.md) · [Índice da Etapa 3](Etapa_3/README.md)
 
-A partir da raiz, com Node.js 22.12 ou posterior, execute `node --test testes.mjs`. Os oito testes iniciam um servidor local e usam respostas controladas para verificar o cliente, os erros de consulta e a remoção de duplicatas. Não são necessárias credenciais para esses testes.
+## Como testar a busca
 
-O [servidor de desenvolvimento](servidor.mjs) escuta em 127.0.0.1 na porta 3000. Configure GNEWS_KEY apenas no ambiente do servidor e execute `node servidor.mjs`. Para consultar, acesse `http://127.0.0.1:3000/api/noticias?q=educacao`. Não exponha a porta diretamente na internet.
+Com Node.js 22.12 ou posterior, rode o comando abaixo na pasta principal. Os oito testes usam um servidor local com respostas simuladas do provedor de notícias. Para essa parte, você não precisa de conta ou chave de API.
 
-### Aplicativo Expo
+```sh
+node --test testes.mjs
+```
 
-O [pacote da equipe](Etapa_3/projeto-checker-news.zip) preserva a versão original. Com Python 3.10 ou superior, execute na raiz do repositório os comandos abaixo. No Windows, também é possível usar `py` no lugar de `python`.
+Para consultar o serviço real, configure `GNEWS_KEY` no ambiente do servidor e execute `node servidor.mjs`. A consulta de exemplo é `http://127.0.0.1:3000/api/noticias?q=educacao`.
+
+## Aplicativo Expo
+
+O [ZIP de dezembro](Etapa_3/projeto-checker-news.zip) guarda a versão das capturas de tela. Para montar o app com a busca atualizada, use o script abaixo. Com Python 3.10 ou superior, execute na raiz do repositório os comandos abaixo. No Windows, também é possível usar `py` no lugar de `python`.
 
 ```sh
 python preparar_app.py
@@ -43,7 +47,7 @@ O [script de montagem](preparar_app.py) cria uma pasta nova e aplica [o cliente 
 
 ## Planilhas revisadas
 
-As planilhas da Etapa 3 são a base histórica. Para gerar as versões atualizadas, volte à raiz e execute em um ambiente Python com suporte a pip.
+As planilhas da Etapa 3 são a base da simulação Lean. Para gerar as versões atualizadas, volte à raiz e execute em um ambiente Python com suporte a pip.
 
 ```sh
 python -m pip install "openpyxl>=3.1,<4"
@@ -52,8 +56,4 @@ python gerar_planilhas.py
 
 O [gerador](gerar_planilhas.py) salva dois arquivos Excel em `planilhas_revisadas`. Ao abrir, o Excel ou o LibreOffice recalcula as fórmulas. O BSC informa a frequência dos 12 indicadores. Na aba Ideal do fluxo de caixa, a demanda é a mesma do Lean, com custos de equipe e infraestrutura adicionais. A aba Resumo mostra o efeito sobre o saldo anual. Preserve a pasta de saída antes de gerar uma nova edição.
 
-## Leitura dos resultados
-
-A planilha Lean detalha a operação acadêmica. O Plano de Negócios compara essa base com o cenário ideal remunerado. Os 7 interessados entre 30 participantes representam intenção de pagamento. O cenário de 45 assinantes no mês 12 é uma projeção.
-
-As versões anteriores do plano e da especificação sem extensão são registros históricos. Os arquivos Markdown vinculados na tabela são as referências atuais.
+Os arquivos sem extensão na raiz preservam as primeiras versões do plano e da especificação. Os links da tabela abrem os documentos atualizados.
