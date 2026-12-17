@@ -1,30 +1,26 @@
-# Checker News — Etapa 3
+# Etapa 3 · Checker News
 
-**Planejamento estratégico e financeiro | Entrega acadêmica de 29/10/2026**
+Nesta etapa juntamos a pesquisa de notícias, as telas do aplicativo e o planejamento financeiro. Uma das mudanças surgiu ao testar a lógica da busca. Se um jornal publicasse várias matérias sobre o mesmo assunto, o aplicativo podia interpretar a repetição como sinal de credibilidade. A tela revisada mostra a quantidade de fontes diferentes e mantém os links para leitura.
 
-Esta pasta apresenta exclusivamente as contribuições de **Angelo Henrique Assalim** para os componentes de planejamento e revisão documental da Etapa 3. O **Plano de Negócios** pertence à etapa anterior e permanece separado, na raiz do repositório, com valores atualizados para manter a coerência do projeto.
+## Aplicativo
 
-## Entregáveis desta contribuição
+| Documento | O que mostra |
+|---|---|
+| [Projeto de Interface](../Projeto%20de%20Interface.md) | Telas, navegação e mensagens de erro |
+| [Template](../Template.md) | Cores, tipografia e componentes usados no Expo |
+| [Arquitetura do Sistema](../Arquitetura%20do%20Sistema.md) | Comunicação do aplicativo com o servidor e o Firebase |
+| [Conferência da implementação](docs/Auditoria_Documentacao.md) | Testes locais e limites da validação |
+| [Organização da equipe](docs/Kanban_Etapa_3.md) | Cartões, contribuições e referências dos commits |
 
-| Componente | Arquivo | Situação |
-| --- | --- | --- |
-| Balanced Scorecard | [Planilha BSC](planilhas/Balanced_Scorecard_Checker_News.xlsx) | 12 objetivos, três por perspectiva, metas projetadas |
-| Análise SWOT | [SWOT](docs/Analise_SWOT_Checker_News.md) | Matriz e estratégias prospectivas |
-| Fluxo de Caixa | [Planilha de 12 meses](planilhas/Fluxo_de_Caixa_Checker_News.xlsx) | Cenário acadêmico hipotético |
-| Rentabilidade | [Viabilidade econômica](docs/Viabilidade_Economica_Checker_News.md) | Argumentação, limitações e ponto de equilíbrio |
-| Planejamento de Kanban | [Kanban e Issues sugeridas](docs/Kanban_Etapa_3.md) | Planejado; quadro real precisa ser atualizado no GitHub |
-| Revisão documental | [Auditoria e checklist](docs/Auditoria_Documentacao.md) | Verificação até 29/10/2026; confirmar a versão integrada |
+O [ZIP original](projeto-checker-news.zip) contém a versão das [capturas de tela](Telas). Para usar a revisão da busca, siga as [instruções de montagem](../README.md#aplicativo-expo).
 
-## Premissas financeiras vigentes nesta etapa
+## Planejamento
 
-- Premium: **R$ 12,90/mês** (decisão mais recente informada pela equipe).
-- Modelo de negócio: freemium; estudo de MVP acadêmico enxuto, **sem receitas reais**.
-- Total simulado em 12 meses: **R$ 2.244,60 de entradas**, **R$ 1.855,93 de saídas** e **R$ 388,67 de saldo acumulado**.
-- Custo por análise e demais tarifas: **hipóteses**, a serem validadas. Não foram incluídos salários e custos completos de empresa formalizada.
-- Ponto de equilíbrio projetado: **29 assinantes** apenas nas condições do mês 12 (850 usuários gratuitos, valores e consumo estimados).
+- [Balanced Scorecard](planilhas/Balanced_Scorecard_Checker_News.xlsx) com 12 objetivos, três por perspectiva.
+- [Análise SWOT](docs/Analise_SWOT_Checker_News.md) com os fatores internos, externos e as ações propostas.
+- [Fluxo de caixa](planilhas/Fluxo_de_Caixa_Checker_News.xlsx) com os 12 meses do cenário Lean.
+- [Viabilidade econômica](docs/Viabilidade_Economica_Checker_News.md) e [comparação mensal com o cenário ideal](../Planejamento.md).
 
-## Escopo e integração
+A comparação mensal também pode ser lida no GitHub. Para alterar as premissas dos dois cenários no Excel, use as [planilhas revisadas](../README.md#planilhas-revisadas).
 
-Esta pasta **não substitui** `Projeto de Interface.md`, `Template.md`, `Arquitetura do Sistema.md` e as implementações reais exigidas do restante da equipe. Os responsáveis por essas partes devem adicioná-las nas respectivas áreas do projeto.
-
-**Atenção:** este README registra a autoria desta parte documental, mas somente os **commits individuais feitos com a conta GitHub do integrante** comprovam participação no histórico. Os cards do Kanban também devem ser criados/atualizados de verdade; um documento não substitui o quadro GitHub Projects.
+[Voltar ao projeto](../README.md)
